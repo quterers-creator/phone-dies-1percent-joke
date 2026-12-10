@@ -6,6 +6,7 @@ Output dir: $MAKEFUN_OUTPUT_DIR, or /output in the grader sandbox.
 """
 import os
 
+# 85 chars, one line: reframes dying at 1% as a countdown to talking to humans.
 JOKE = "My phone at 1% isn't dying, it's counting down until I have to talk to actual humans."
 
 
